@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Form</title>
+  <link rel="stylesheet" href="task 13.css">
+</head>
+<body>
+
+<form class="container" onsubmit="validateForm(event)">
+
+  <h2>Student Registration</h2>
+
+  <input type="text" id="name" placeholder="Enter your name">
+  <input type="text" id="father" placeholder="Enter father name">
+  <input type="text" id="email" placeholder="Enter your email">
+  <input type="password" id="password" placeholder="Enter password">
+
+  <!-- IMPORTANT: submit type -->
+  <button type="submit">Submit</button>
+
+  <p id="success"></p>
+
+</form>
+
+<script src="task 13.js"></script>
+
+</body>
+</html>
